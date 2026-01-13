@@ -1,0 +1,12 @@
+# Ignore artifacts and environment
+venv/
+artifacts/
+*.pkl
+
+# Ignore large temporary files
+__pycache__/
+*.log
+
+# Allow dataset
+# (remove data/ and *.csv from ignore)
+*.egg-info/
